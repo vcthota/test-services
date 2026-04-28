@@ -1,0 +1,37 @@
+query FullFederationQuery {
+  me {
+    id
+    name
+    username
+    reviews {
+      id
+      body
+      product {
+        upc
+        name
+        price
+        weight
+        inStock
+        shippingEstimate
+      }
+    }
+  }
+  topProducts(first: 15) {
+    upc
+    name
+    price
+    weight
+    inStock
+    shippingEstimate
+    reviews {
+      id
+      body
+      author {
+        id
+        name
+        username
+      }
+    }
+  }
+}
+

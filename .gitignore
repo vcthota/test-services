@@ -1,0 +1,29 @@
+# Build outputs
+**/build/
+**/.gradle/
+**/out/
+
+# Gradle wrapper jars (keep .properties)
+**/gradle/wrapper/gradle-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# macOS
+.DS_Store
+

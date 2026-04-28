@@ -1,0 +1,6 @@
+APOLLO_ELV2_LICENSE=accept rover supergraph compose --config ./rover-config.yaml > supergraph.graphql
+
+rover subgraph introspect http://localhost:8081/products/graphql > products-schema.graphql
+rover subgraph introspect http://localhost:8082/accounts/graphql > accounts-schema.graphql
+rover subgraph introspect http://localhost:8083/reviews/graphql > reviews-schema.graphql
+rover subgraph introspect http://localhost:8084/inventory/graphql > inventory-schema.graphql
